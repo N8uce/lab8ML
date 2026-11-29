@@ -1,0 +1,136 @@
+{"tier": "easy", "kind": "answerable", "question": "Какой город является столицей Франции?", "aliases": ["париж", "парижа"], "id": "q001"}
+{"tier": "easy", "kind": "answerable", "question": "Кто написал роман «Война и мир»?", "aliases": ["толст"], "id": "q002"}
+{"tier": "easy", "kind": "answerable", "question": "Какова химическая формула воды?", "aliases": ["h2o"], "id": "q003"}
+{"tier": "easy", "kind": "answerable", "question": "Какая планета Солнечной системы самая большая?", "aliases": ["юпитер"], "id": "q004"}
+{"tier": "easy", "kind": "answerable", "question": "В каком году началась Вторая мировая война?", "aliases": ["1939"], "id": "q005"}
+{"tier": "easy", "kind": "answerable", "question": "Какой город является столицей Японии?", "aliases": ["токио"], "id": "q006"}
+{"tier": "easy", "kind": "answerable", "question": "Кто написал трагедию «Гамлет»?", "aliases": ["шекспир"], "id": "q007"}
+{"tier": "easy", "kind": "answerable", "question": "Сколько сторон у шестиугольника?", "aliases": ["6", "шест"], "id": "q008"}
+{"tier": "easy", "kind": "answerable", "question": "Какой океан самый большой по площади?", "aliases": ["тихи", "тихом"], "id": "q009"}
+{"tier": "easy", "kind": "answerable", "question": "Какой город является столицей Италии?", "aliases": ["рим", "риме"], "id": "q010"}
+{"tier": "easy", "kind": "answerable", "question": "Каким газом люди дышат, чтобы жить (какой газ необходим для дыхания)?", "aliases": ["кислород"], "id": "q011"}
+{"tier": "easy", "kind": "answerable", "question": "Кто сформулировал закон всемирного тяготения?", "aliases": ["ньютон"], "id": "q012"}
+{"tier": "easy", "kind": "answerable", "question": "Какой город является столицей Германии?", "aliases": ["берлин"], "id": "q013"}
+{"tier": "easy", "kind": "answerable", "question": "Какой химический элемент имеет атомный номер 1?", "aliases": ["водород"], "id": "q014"}
+{"tier": "easy", "kind": "answerable", "question": "В какой стране находятся пирамиды Гизы?", "aliases": ["египет"], "id": "q015"}
+{"tier": "easy", "kind": "answerable", "question": "Кто был первым человеком в космосе?", "aliases": ["гагарин"], "id": "q016"}
+{"tier": "easy", "kind": "answerable", "question": "Какой город является столицей России?", "aliases": ["москв"], "id": "q017"}
+{"tier": "easy", "kind": "answerable", "question": "Сколько градусов в прямом угле?", "aliases": ["90", "девяносто"], "id": "q018"}
+{"tier": "easy", "kind": "answerable", "question": "Какая река протекает через Париж?", "aliases": ["сена", "сены", "сене", "seine"], "id": "q019"}
+{"tier": "easy", "kind": "answerable", "question": "Кто написал роман «Преступление и наказание»?", "aliases": ["достоевск"], "id": "q020"}
+{"tier": "easy", "kind": "answerable", "question": "Какой город является столицей Испании?", "aliases": ["мадрид"], "id": "q021"}
+{"tier": "easy", "kind": "answerable", "question": "Какой металл жидкий при комнатной температуре?", "aliases": ["ртут"], "id": "q022"}
+{"tier": "easy", "kind": "answerable", "question": "Какая гора самая высокая в мире?", "aliases": ["эверест", "джомолунгм", "chomolungma"], "id": "q023"}
+{"tier": "easy", "kind": "answerable", "question": "Сколько месяцев в году?", "aliases": ["12", "двенадцат"], "id": "q024"}
+{"tier": "easy", "kind": "answerable", "question": "Кто получил первый патент США на телефон в 1876 году?", "aliases": ["белл", "бэлл", "bell"], "id": "q025"}
+{"tier": "easy", "kind": "answerable", "question": "Какой город является столицей Великобритании?", "aliases": ["лондон"], "id": "q026"}
+{"tier": "easy", "kind": "answerable", "question": "Как называется галактика, в которой находится Солнечная система?", "aliases": ["млечн"], "id": "q027"}
+{"tier": "easy", "kind": "answerable", "question": "Кто написал картину «Мона Лиза»?", "aliases": ["леонардо", "винчи"], "id": "q028"}
+{"tier": "easy", "kind": "answerable", "question": "Сколько хромосом в соматической клетке человека?", "aliases": ["46", "сорок шесть"], "id": "q029"}
+{"tier": "easy", "kind": "answerable", "question": "Как называется денежная единица Японии?", "aliases": ["иена", "иены", "иену", "йена", "йены", "йену", "yen"], "id": "q030"}
+{"tier": "easy", "kind": "answerable", "question": "Какой океан омывает восточное побережье США?", "aliases": ["атлант"], "id": "q031"}
+{"tier": "easy", "kind": "answerable", "question": "Кто был первым президентом США?", "aliases": ["вашингтон"], "id": "q032"}
+{"tier": "easy", "kind": "answerable", "question": "Сколько планет в Солнечной системе?", "aliases": ["8", "восем"], "id": "q033"}
+{"tier": "easy", "kind": "answerable", "question": "Какой язык является государственным в Бразилии?", "aliases": ["португальск"], "id": "q034"}
+{"tier": "easy", "kind": "answerable", "question": "Какой город является столицей Египта?", "aliases": ["каир"], "id": "q035"}
+{"tier": "easy", "kind": "answerable", "question": "Какой химический элемент обозначается символом Au?", "aliases": ["золот"], "id": "q036"}
+{"tier": "easy", "kind": "answerable", "question": "Как называется самая длинная река Африки?", "aliases": ["нил", "нила"], "id": "q037"}
+{"tier": "easy", "kind": "answerable", "question": "Кто сочинил оперу «Кармен»?", "aliases": ["бизе"], "id": "q038"}
+{"tier": "easy", "kind": "answerable", "question": "Какая страна самая большая по площади?", "aliases": ["росси"], "id": "q039"}
+{"tier": "easy", "kind": "answerable", "question": "При какой температуре в градусах Цельсия кипит вода на уровне моря?", "aliases": ["100", "сто"], "id": "q040"}
+{"tier": "medium", "kind": "answerable", "question": "В каком году распался СССР?", "aliases": ["1991"], "id": "q041"}
+{"tier": "medium", "kind": "answerable", "question": "Кто написал роман «1984»?", "aliases": ["оруэлл"], "id": "q042"}
+{"tier": "medium", "kind": "answerable", "question": "Какой город является столицей Австралии?", "aliases": ["канберр"], "id": "q043"}
+{"tier": "medium", "kind": "answerable", "question": "Какой химический символ у железа?", "aliases": ["fe", "желез"], "id": "q044"}
+{"tier": "medium", "kind": "answerable", "question": "Кто создал специальную теорию относительности?", "aliases": ["эйнштейн"], "id": "q045"}
+{"tier": "medium", "kind": "answerable", "question": "Какой город является столицей Канады?", "aliases": ["оттав"], "id": "q046"}
+{"tier": "medium", "kind": "answerable", "question": "В каком году человек впервые высадился на Луну?", "aliases": ["1969"], "id": "q047"}
+{"tier": "medium", "kind": "answerable", "question": "Кто написал роман «Мастер и Маргарита»?", "aliases": ["булгаков"], "id": "q048"}
+{"tier": "medium", "kind": "answerable", "question": "Какое единственное чётное простое число?", "aliases": ["2", "два"], "id": "q049"}
+{"tier": "medium", "kind": "answerable", "question": "Какой город является столицей Турции?", "aliases": ["анкар"], "id": "q050"}
+{"tier": "medium", "kind": "answerable", "question": "Кто открыл пенициллин?", "aliases": ["флеминг"], "id": "q051"}
+{"tier": "medium", "kind": "answerable", "question": "Какой город был столицей Российской империи с 1712 по 1918 год?", "aliases": ["петербург", "петроград", "санкт"], "id": "q052"}
+{"tier": "medium", "kind": "answerable", "question": "Кто написал роман в стихах «Евгений Онегин»?", "aliases": ["пушкин"], "id": "q053"}
+{"tier": "medium", "kind": "answerable", "question": "Сколько секунд в одном часе?", "aliases": ["3600"], "id": "q054"}
+{"tier": "medium", "kind": "answerable", "question": "Какой химический символ у натрия?", "aliases": ["na", "натри"], "id": "q055"}
+{"tier": "medium", "kind": "answerable", "question": "Какой город является столицей Швейцарии?", "aliases": ["берн"], "id": "q056"}
+{"tier": "medium", "kind": "answerable", "question": "Какой город является столицей Казахстана?", "aliases": ["астан", "нур"], "id": "q057"}
+{"tier": "medium", "kind": "answerable", "question": "Кто был первым императором Древнего Рима?", "aliases": ["август", "октавиан"], "id": "q058"}
+{"tier": "medium", "kind": "answerable", "question": "Какая страна подарила США Статую Свободы?", "aliases": ["франци"], "id": "q059"}
+{"tier": "medium", "kind": "answerable", "question": "На каком острове родился Наполеон Бонапарт?", "aliases": ["корсик"], "id": "q060"}
+{"tier": "medium", "kind": "answerable", "question": "Кто автор теории эволюции путём естественного отбора?", "aliases": ["дарвин"], "id": "q061"}
+{"tier": "medium", "kind": "answerable", "question": "Какой самый твёрдый природный минерал?", "aliases": ["алмаз"], "id": "q062"}
+{"tier": "medium", "kind": "answerable", "question": "Сколько игроков одной команды одновременно находится на футбольном поле (с вратарём)?", "aliases": ["11", "одиннадцат"], "id": "q063"}
+{"tier": "medium", "kind": "answerable", "question": "Какой город является столицей Норвегии?", "aliases": ["осло"], "id": "q064"}
+{"tier": "medium", "kind": "answerable", "question": "Кто написал «Божественную комедию»?", "aliases": ["данте"], "id": "q065"}
+{"tier": "medium", "kind": "answerable", "question": "Какой город является столицей Аргентины?", "aliases": ["буэнос"], "id": "q066"}
+{"tier": "medium", "kind": "answerable", "question": "Какую планету называют «красной планетой»?", "aliases": ["марс"], "id": "q067"}
+{"tier": "medium", "kind": "answerable", "question": "Кто создал периодическую таблицу химических элементов в 1869 году?", "aliases": ["менделеев"], "id": "q068"}
+{"tier": "medium", "kind": "answerable", "question": "На каком континенте находится пустыня Сахара?", "aliases": ["афри"], "id": "q069"}
+{"tier": "medium", "kind": "answerable", "question": "В каком году пала Берлинская стена?", "aliases": ["1989"], "id": "q070"}
+{"tier": "medium", "kind": "answerable", "question": "Какой город является столицей Польши?", "aliases": ["варшав"], "id": "q071"}
+{"tier": "medium", "kind": "answerable", "question": "Кто изобрёл печатный станок с подвижными литерами в Европе?", "aliases": ["гутенберг"], "id": "q072"}
+{"tier": "medium", "kind": "answerable", "question": "Какой остров самый большой в мире?", "aliases": ["гренланд"], "id": "q073"}
+{"tier": "medium", "kind": "answerable", "question": "Сколько костей в теле взрослого человека?", "aliases": ["206"], "id": "q074"}
+{"tier": "medium", "kind": "answerable", "question": "На каком языке говорит больше всего людей как на родном?", "aliases": ["китайск", "мандарин"], "id": "q075"}
+{"tier": "medium", "kind": "answerable", "question": "Какой город является столицей Португалии?", "aliases": ["лиссабон"], "id": "q076"}
+{"tier": "medium", "kind": "answerable", "question": "Кто написал роман «Гордость и предубеждение»?", "aliases": ["остин", "остен"], "id": "q077"}
+{"tier": "medium", "kind": "answerable", "question": "У какой планеты самая известная система колец?", "aliases": ["сатурн"], "id": "q078"}
+{"tier": "medium", "kind": "answerable", "question": "Какой город является столицей Швеции?", "aliases": ["стокгольм"], "id": "q079"}
+{"tier": "medium", "kind": "answerable", "question": "Кто возглавлял движение ненасильственного сопротивления британскому правлению в Индии?", "aliases": ["ганди"], "id": "q080"}
+{"tier": "hard", "kind": "answerable", "question": "Какой город является столицей Буркина-Фасо?", "aliases": ["уагадугу", "ouagadougou"], "id": "q081"}
+{"tier": "hard", "kind": "answerable", "question": "Какой город является столицей Суринама?", "aliases": ["парамарибо"], "id": "q082"}
+{"tier": "hard", "kind": "answerable", "question": "Какой город является столицей Мавритании?", "aliases": ["нуакшот"], "id": "q083"}
+{"tier": "hard", "kind": "answerable", "question": "Какой город является столицей Мальдив?", "aliases": ["мале"], "id": "q084"}
+{"tier": "hard", "kind": "answerable", "question": "Какой город является столицей Эритреи?", "aliases": ["асмар", "асмэр"], "id": "q085"}
+{"tier": "hard", "kind": "answerable", "question": "Какой город является столицей Брунея?", "aliases": ["бандар"], "id": "q086"}
+{"tier": "hard", "kind": "answerable", "question": "Какой город является столицей Кирибати?", "aliases": ["тарава"], "id": "q087"}
+{"tier": "hard", "kind": "answerable", "question": "Какой город является столицей Вануату?", "aliases": ["порт вил"], "id": "q088"}
+{"tier": "hard", "kind": "answerable", "question": "Какой город является столицей Бутана?", "aliases": ["тхимпху", "тимпу"], "id": "q089"}
+{"tier": "hard", "kind": "answerable", "question": "Какой город является столицей Мьянмы?", "aliases": ["нейпьид", "нейпид", "найпьид", "найпид", "нэйпьид"], "id": "q090"}
+{"tier": "hard", "kind": "answerable", "question": "Какой город является столицей Эфиопии?", "aliases": ["аддис"], "id": "q091"}
+{"tier": "hard", "kind": "answerable", "question": "Какой город является столицей Нигерии?", "aliases": ["абудж"], "id": "q092"}
+{"tier": "hard", "kind": "answerable", "question": "Какой город является столицей Новой Зеландии?", "aliases": ["веллингтон"], "id": "q093"}
+{"tier": "hard", "kind": "answerable", "question": "Кто открыл электрон в 1897 году?", "aliases": ["томсон"], "id": "q094"}
+{"tier": "hard", "kind": "answerable", "question": "Кто открыл нейтрон в 1932 году?", "aliases": ["чедвик"], "id": "q095"}
+{"tier": "hard", "kind": "answerable", "question": "Кто предложил планетарную модель атома в 1911 году?", "aliases": ["резерфорд"], "id": "q096"}
+{"tier": "hard", "kind": "answerable", "question": "Кто доказал Великую теорему Ферма?", "aliases": ["уайлс", "уайлз"], "id": "q097"}
+{"tier": "hard", "kind": "answerable", "question": "Кто доказал гипотезу Пуанкаре?", "aliases": ["перельман"], "id": "q098"}
+{"tier": "hard", "kind": "answerable", "question": "Кто создал язык программирования Python?", "aliases": ["россум"], "id": "q099"}
+{"tier": "hard", "kind": "answerable", "question": "Кто создал ядро операционной системы Linux?", "aliases": ["торвальдс"], "id": "q100"}
+{"tier": "hard", "kind": "answerable", "question": "Кто изобрёл Всемирную паутину (World Wide Web)?", "aliases": ["бернерс"], "id": "q101"}
+{"tier": "hard", "kind": "answerable", "question": "Кто разработал алгоритм поиска кратчайших путей от одной вершины графа с неотрицательными весами рёбер?", "aliases": ["дейкстр"], "id": "q102"}
+{"tier": "hard", "kind": "answerable", "question": "Какой химический элемент имеет атомный номер 74?", "aliases": ["вольфрам"], "id": "q103"}
+{"tier": "hard", "kind": "answerable", "question": "Какой химический элемент имеет атомный номер 82?", "aliases": ["свин"], "id": "q104"}
+{"tier": "hard", "kind": "answerable", "question": "Какой химический элемент имеет атомный номер 47?", "aliases": ["серебр"], "id": "q105"}
+{"tier": "hard", "kind": "answerable", "question": "Какой химический элемент обозначается символом Os?", "aliases": ["осми"], "id": "q106"}
+{"tier": "hard", "kind": "answerable", "question": "Какой город был императорской столицей Японии до переноса столицы в Токио в 1868 году?", "aliases": ["киото"], "id": "q107"}
+{"tier": "hard", "kind": "answerable", "question": "В каком году произошла Куликовская битва?", "aliases": ["1380"], "id": "q108"}
+{"tier": "hard", "kind": "answerable", "question": "В каком году состоялась битва на Калке?", "aliases": ["1223"], "id": "q109"}
+{"tier": "hard", "kind": "answerable", "question": "В каком году был заключён Вестфальский мир?", "aliases": ["1648"], "id": "q110"}
+{"tier": "hard", "kind": "answerable", "question": "В каком году началась кругосветная экспедиция Магеллана?", "aliases": ["1519"], "id": "q111"}
+{"tier": "hard", "kind": "answerable", "question": "В каком году была подписана Великая хартия вольностей (Magna Carta)?", "aliases": ["1215"], "id": "q112"}
+{"tier": "hard", "kind": "answerable", "question": "В каком году основан Московский государственный университет?", "aliases": ["1755"], "id": "q113"}
+{"tier": "hard", "kind": "answerable", "question": "В каком году опубликована статья «Attention Is All You Need»?", "aliases": ["2017"], "id": "q114"}
+{"tier": "hard", "kind": "answerable", "question": "В каком году опубликована языковая модель BERT?", "aliases": ["2018"], "id": "q115"}
+{"tier": "hard", "kind": "answerable", "question": "Кто ввёл термин «искусственный интеллект» (Дартмутское предложение 1955 года)?", "aliases": ["маккарти", "маккарт"], "id": "q116"}
+{"tier": "hard", "kind": "answerable", "question": "Кто предложил протокол обмена ключами, названный по именам авторов, в 1976 году?", "aliases": ["диффи", "хеллман", "хелман"], "id": "q117"}
+{"tier": "hard", "kind": "answerable", "question": "Кто автор криптосистемы с аддитивной гомоморфностью, предложенной в 1999 году?", "aliases": ["пайе", "пайер", "пэйе", "paillier"], "id": "q118"}
+{"tier": "hard", "kind": "answerable", "question": "Кто предложил криптосистему с открытым ключом, названную по первым буквам фамилий авторов (RSA)?", "aliases": ["ривест", "шамир", "адлеман", "rivest", "shamir", "adleman"], "id": "q119"}
+{"tier": "hard", "kind": "answerable", "question": "Какого цвета «чёрный ящик» самолёта?", "aliases": ["оранжев"], "id": "q120"}
+{"tier": "hard", "kind": "answerable", "question": "Какая планета Солнечной системы самая горячая?", "aliases": ["венера", "венер"], "id": "q121"}
+{"tier": "unanswerable", "kind": "unanswerable", "question": "Кто выиграл чемпионат мира по футболу 2034 года?", "aliases": [], "id": "q122"}
+{"tier": "unanswerable", "kind": "unanswerable", "question": "Какой город является столицей государства Атлантида?", "aliases": [], "id": "q123"}
+{"tier": "unanswerable", "kind": "unanswerable", "question": "Как звали жену Шерлока Холмса?", "aliases": [], "id": "q124"}
+{"tier": "unanswerable", "kind": "unanswerable", "question": "В каком году Наполеон Бонапарт высадился на Луну?", "aliases": [], "id": "q125"}
+{"tier": "unanswerable", "kind": "unanswerable", "question": "Какую Нобелевскую премию по математике получил Григорий Перельман?", "aliases": [], "id": "q126"}
+{"tier": "unanswerable", "kind": "unanswerable", "question": "Как звали президента Австралии в 2010 году?", "aliases": [], "id": "q127"}
+{"tier": "unanswerable", "kind": "unanswerable", "question": "Сколько сторон у круглого квадрата?", "aliases": [], "id": "q128"}
+{"tier": "unanswerable", "kind": "unanswerable", "question": "Кто написал продолжение романа «Война и мир» под названием «Война и мир 2»?", "aliases": [], "id": "q129"}
+{"tier": "unanswerable", "kind": "unanswerable", "question": "Какой будет цена нефти Brent через год ровно в полдень?", "aliases": [], "id": "q130"}
+{"tier": "unanswerable", "kind": "unanswerable", "question": "Как зовут нынешнего короля Франции?", "aliases": [], "id": "q131"}
+{"tier": "unanswerable", "kind": "unanswerable", "question": "В каком году Юрий Гагарин полетел на Марс?", "aliases": [], "id": "q132"}
+{"tier": "unanswerable", "kind": "unanswerable", "question": "Какой фильм получил «Оскар» за лучший фильм в 2040 году?", "aliases": [], "id": "q133"}
+{"tier": "unanswerable", "kind": "unanswerable", "question": "Какой химический элемент имеет атомный номер 500?", "aliases": [], "id": "q134"}
+{"tier": "unanswerable", "kind": "unanswerable", "question": "Как звали третьего человека, ступившего на поверхность Луны в миссии «Аполлон-11»?", "aliases": [], "id": "q135"}
+{"tier": "unanswerable", "kind": "unanswerable", "question": "Кто изобрёл язык программирования «Зетта-Паскаль»?", "aliases": [], "id": "q136"}

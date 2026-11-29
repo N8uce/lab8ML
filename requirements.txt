@@ -1,0 +1,8 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+# для запуска HF-моделей (tiny-gpt2, Qwen2.5-0.5B) в Colab/локально:
+transformers
+torch
+accelerate
